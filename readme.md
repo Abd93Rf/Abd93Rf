@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
 
-# Salut, moi c'est Abd'R
+# Salut, moi c'est ABDER
 
 ### `<Étudiant en Cybersécurité | Développement, Réseaux & IA  />`
 
@@ -20,9 +20,9 @@ class Developer:
     def __init__(self):
         self.status = "Diplômé d'un BTS Cybersécurité, Informatique et Réseaux, Electronique"
         self.location = "Seine-Saint-Denis"
-        self.current_focus = ["Cybersécurité", "Intelligence Artificielle", "Développement projets innovants"
+        self.current_focus = ["Infrastructure IT, Cybersécurité", "Intelligence Artificielle"]
         self.looking_for = {
-        "alternance": "Septembre 2026"
+        "Job": "Systèmes & Réseaux"
         }
         self.passion = ["Informatique et cybersécurité", "Sport", "Cinéma"]
         self.portfolio = "https://www.abdstudio.fr/"
@@ -32,7 +32,7 @@ abdr = Developer()
 
 ## Recherche active
 
-> **Alternance** : A la recherche d'une alternance en Informatique **pour l'année 2026-2027**
+> **JOB** : A la recherche d'un emploi de Technicien ou Administrateur Systèmes et Réseaux
 
 ---
 
@@ -100,7 +100,3 @@ Objectif : concevoir un système capable de **rechercher automatiquement des don
 
 
 
-
-
-
-Test depuis VS Code
